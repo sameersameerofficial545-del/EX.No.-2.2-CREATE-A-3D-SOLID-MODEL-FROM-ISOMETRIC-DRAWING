@@ -9,102 +9,45 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload
+## PROCEDURE   
+1. Open Autodesk Fusion 360 and create a new design. Select the XY plane and click on Create Sketch.
+2. Select the Circle tool and draw a circle on the sketch plane. Enter the required dimensions.<img width="645" height="557" alt="Screenshot 2026-12-01 183900" src="https://github.com/user-attachments/assets/434d725a-5002-4adc-aea1-28c75cd0700a" />
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+3. Using the Line and Arc tools, create an obround (elongated) base profile with rounded ends.
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+4. Draw two circles at both ends of the base profile to create mounting holes. Apply the required dimensions and maintain a centre distance of 28 mm.<img width="1001" height="596" alt="Screenshot 2026-12-01 183942" src="https://github.com/user-attachments/assets/0c3b4728-6cc5-42a4-9b67-c718fb503c5c" />
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+5. Use the Mirror command to duplicate the concentric circles on the opposite side by selecting the vertical centre line as the mirror line.<img width="990" height="582" alt="Screenshot 2026-12-01 184013" src="https://github.com/user-attachments/assets/305287b8-8692-4dbd-aa97-fddbce5d20ee" />
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+6. Click on Finish Sketch and use the Extrude command to give thickness to the base profile.<img width="1013" height="632" alt="Screenshot 2026-12-01 184033" src="https://github.com/user-attachments/assets/9eba3a9f-ae3a-4409-b5f5-bb60d562c8aa" />
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+7. Create another sketch on the required face. Draw the upper supporting portion using circles and lines, and apply the necessary dimensions.<img width="1027" height="643" alt="Screenshot 2026-12-01 184054" src="https://github.com/user-attachments/assets/cffaa1cd-5235-4fdb-be96-3ce08d1ba4dd" />
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+8. Use the Extrude command to create the vertical support and upper arm portion of the component.<img width="951" height="650" alt="Screenshot 2026-12-01 184118" src="https://github.com/user-attachments/assets/1485dd98-88ac-4e8b-afa6-15c9ffe9a090" />
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
+
+9. Select the required side face and create a triangular sketch to form the supporting rib.<img width="997" height="696" alt="Screenshot 2026-12-01 184135" src="https://github.com/user-attachments/assets/458203cc-51d4-48cf-9a13-dd9760fcde1b" />
+
+
+10. Use the Rib command and set the rib thickness to 5 mm. Click OK to complete the rib.
+11. Check the complete 3D model from different viewing angles and make sure all the features are properly formed.<img width="1015" height="733" alt="Screenshot 2026-12-01 184159" src="https://github.com/user-attachments/assets/5ce144a9-a541-45d8-a2b5-d18b4c98476d" />
+
+
+12. Finally, save the completed design.
+
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
+<img width="1102" height="777" alt="Screenshot 2026-12-01 183556" src="https://github.com/user-attachments/assets/025da778-6a0c-4023-b334-cf50f2e834c4" />
+
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
